@@ -1,0 +1,232 @@
+:root {
+    --yellow-color:rgb(252, 183, 43);
+    --dark-navy-color:rgb(73, 85, 103);
+    --dim-grey-color:rgb(147, 156, 170);
+    --light-grey-color:rgb(229, 236, 244);
+    --footer-bg-color:rgb(51,58,68);
+    --white-color: #fff;
+    --snow-color:rgb(242, 245, 249);
+    --light-yellow:rgb(255, 244, 223);
+    --font-space-mono: "space mono";
+    --font-lexend-deca: "lexend deca";
+    --hamburger-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 18 18'%3E%3Cpath fill='none' stroke='rgb(252,183,43)' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M5 17h14M5 12h14M5 7h14'/%3E%3C/svg%3E") !important;
+}
+
+* {
+    margin: 0px !important;
+    padding:0px !important;
+}
+
+/* ================ COLORS ================= */
+.bg-yellow{background-color: var(--yellow-color) !important;}
+.bg-dark-navy {background-color: var(--footer-bg-color) !important;}
+.text-dim-grey{color: var(--dim-grey-color)!important;} 
+.text-light-grey{color: var(--light-grey-color)!important;}
+.text-dark-navy{color: var(--dark-navy-color)!important;}
+.dark-navy-bg{background-color: var(--footer-bg-color) !important;}
+.light-grey-circle{border-radius: 50% !important; background-color: var(--light-grey-color) !important;}
+
+/* ================ FONT FAMILY ================= */
+.font-family-space-mono{font-family: var(--font-space-mono)!important;}
+.font-family-lexend-deca{font-family: var(--font-lexend-deca)!important;}
+
+/* ================ FONT SIZE ================= */
+.fs-15{font-size: 15px !important;}
+.fs-18{font-size: 18px !important;}
+.fs-24{font-size: 24px !important;}
+.fs-48{font-size: 48px !important;}
+.fs-56{font-size: 56px !important;}
+
+/* ================ LINE HEIGHT ================= */
+.line-height-25{line-height: 25px !important;}
+.line-height-28{ line-height: 28px !important;}
+.line-height-48{line-height: 48px !important;}
+
+/* ================ LETTER / WORD SPACING ================= */
+.letter-space-h1{letter-spacing: -2.5px !important;}
+.letter-space-h4{letter-spacing: -1.07px !important;}
+/* .letter-space-p{word-spacing: -1px;} */
+
+/* ================ HEIGHT ================= */
+.h-37{height: 37px !important;}
+.h-80{height: 80px !important;}
+.h-100vh{height: 100vh !important;}
+.h-70vh{height: 70vh !important;}
+.h-80vh{height: 80vh !important;}
+.h-430{ /* height: 400px !important; overridden in media queries */ }
+
+/* ================ WIDTH ================= */
+.w-0{width: 0px !important;}
+.w-5{width: 5px;}
+.w-70{width: 70vw !important;}
+.w-80{width: 80px !important;}
+.w-170{width: 170px !important;}
+.w-400{width: 400px !important;}
+.w-430{ /* width: 400px !important; overridden in media queries */ }
+.w-470{ /* width: 470px; overridden in media queries */ }
+
+/* ================ BORDER RADIUS ================= */
+.border-radius-none{border-radius: 0px !important;}
+.border-radius-round{border-radius: 50% !important;}
+
+/* ================ POSITION / Z-INDEX ================= */
+.-top-100{ /* top:-80px !important; overridden in media queries */ }
+.-z-index{z-index: -1 !important;}
+.circles-end{left: 45px !important;}
+.left-270{ /* left: 270px !important; overridden in media queries */ }
+.right{right:30px !important;}
+.right-80{ /* right: 100px !important; overridden in media queries */ }
+.right-100{ /* right: 1000px !important; overridden in media queries */ }
+
+/* ================ PADDING / BUTTONS ================= */
+.btn-p{ padding: 15px 35px !important;}
+.btn:hover{
+     background-color:transparent !important;
+     border: 2px solid var(--yellow-color) !important; 
+     color: var(--yellow-color) !important;
+     cursor: pointer !important;
+}
+
+/* ================ HOVERS ================= */
+.nav-link:hover{color: var(--yellow-color) !important;}
+ul li:hover{color: var(--yellow-color) !important;}
+.hover-white{
+      color: var(--yellow-color);
+}
+.hover-white:hover{
+    color: var(--white-color) !important;
+}
+
+/* ================ BACKGROUNDS ================= */
+#hero{
+    background-image: url(../resources/homePage/hero-bg-img.svg);
+    background-repeat: no-repeat;
+    background-size: cover;    
+    background-position:70% 0px;
+}
+.footer-bg{ 
+    background-image: url(../resources/homePage/footer-bg.svg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center; overridden in media queries */
+}
+
+/* ================ NAV (OFFCANVAS & TOGGLER) ================= */
+.offcanvas{
+    top: 5.3rem !important;
+    width: 17rem !important;
+}
+.offcanvas-backdrop.show{
+    top: 5.3rem !important;
+}
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+/* ================ HAMBURGER TO CROSS ================= */
+.navbar-toggler {
+  width: 30px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  cursor: pointer;
+}
+.toggler-icon {
+  width: 100%;
+  height: 6px;
+  background: var(--yellow-color);
+  transition: all 0.4s ease-in-out;
+}
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(1) {
+  transform: rotate(45deg)  translateY(13px);
+}
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(2) {
+  opacity: 0;
+}
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(3) {
+  transform: rotate(-45deg)  translateY(-13px);
+}
+
+
+/* ===================== MEDIA QUERIES (selectors alphabetized) ===================== */
+
+/* mobile landscape (≤576px) */
+@media (max-width: 576px) {
+  .footer-bg{background-position:right bottom ;}
+  .fs-xs-48 {font-size: 32px !important;}
+  .h-430 {height: 311px !important;}
+  .left-270 {left: 100px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .line-height-xs-48 {line-height:32px !important ;}
+  .right-100 {right: 840px !important;}
+  .right-250 {right: 250px !important;}
+  .w-430 {width: 311px !important;}
+}
+
+/* tablets (≥576px) */
+@media (min-width: 576px) {
+  .footer-bg{background-position:right bottom ;}
+  .fs-xs-48 {font-size: 32px !important;}
+  .h-430 {height: 311px !important;}
+  .left-270 {left: 100px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .line-height-xs-48 {line-height:32px !important ;}
+  .right-100 {right: 840px !important;}
+  .right-250 {right: 250px !important;}
+  .w-430 {width: 311px !important;}
+}
+
+/* tabs (≥768px) */
+@media (min-width: 768px) {
+ .footer-bg{background-position:right center;}
+ .fs-xs-48 {font-size: 48px !important;}
+ .h-430 {height: 430px !important;}
+ .h-5{height: 5px;}
+ .left-100{left: 160px !important;}
+ .left-270 {left: 300px !important;}
+ .left-xs-30{left: 0px !important; } 
+ .line-height-xs-48 {line-height:48px !important ;}
+ .right-100 {right: 1030px !important;}
+ .right-250 {right: 80px !important;}
+ .right-400{right: 230px !important;}
+ .right-80{right: 570px;}
+ .rotate-90 {  transform: rotate(90deg);}
+ .w-430 {width: 430px !important;}
+ .w-470 {width: 470px;}
+ .w-70{height:400px;}
+}
+
+/* small desktop (≥992px) */
+@media (min-width: 992px) {
+ .footer-bg{background-position:center;}
+ .h-430 {height: 430px !important;}
+ .h-5{height: 5px;}
+ .left-100{left: 160px !important;}
+ .left-270 {left: 300px !important;}
+ .left-xs-30{left: 0px !important; } 
+ .right-100 {right: 1030px !important;}
+ .right-250 {right: 80px !important;}
+ .right-400{right: 230px !important;}
+ .right-80{right: 570px;}
+ .rotate-90 {  transform: rotate(90deg);}
+ .w-430 {width: 430px !important;}
+ .w-470 {width: 470px;}
+ .w-70{height:400px;}
+}
+
+/* desktops (≥1200px) */
+@media (min-width: 1200px) {
+  .-top-100{top: -300px !important;}
+  .h-300{height: 300px !important;}
+  .left-100{left: -400px !important;}
+  .right-250 {right: 0px !important;}
+  .right-400{right: 400px !important;}
+  .right-80 {right: 100px !important;}
+  .rotate-90 {  transform: rotate(0deg);}
+  .w-470 {width: auto;}
+  .w-xl-25{width: 25% !important;}
+}
+
+
+

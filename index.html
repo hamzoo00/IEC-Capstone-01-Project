@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <title>Scoot Home</title>
+   <style>
+        @import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Lexend+Deca:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+</head>
+<body class="w-100">
+
+    <header>
+      <nav class="navbar navbar-light bg-white w-100 py-4 px-5 
+                 navbar-expand-md">
+
+          <div class="container-fluid font-family-space-mono px-xl-5 mx-xl-2">
+        
+             <!-- Toggler (visible only < md) -->
+           <button class="navbar-toggler border-0 d-md-none " type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
+                aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+           </button>
+        
+   
+            <a class="navbar-brand flex-grow-1 text-center flex-md-grow-0" href="#">
+              <img src="resources/homePage/scoot-nav.svg" alt="scoot" class="h-37">
+            </a>
+  
+            <!-- Nav links + button (visible from md and up) -->
+            <div class="collapse navbar-collapse d-none d-md-flex " id="navbarNav">
+              <ul class="navbar-nav ms-5 me-auto mb-xl-0">
+                <li class="nav-item">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="Pages/about.html" target="_blank">About</a>
+                </li>
+                <li class="nav-item ms-4">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="Pages/location.html" target="_blank">Location</a>
+                </li>
+                <li class="nav-item ms-4">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="Pages/careers.html" target="_blank">Careers</a>
+                </li>
+              </ul>
+              <div class="d-flex">
+                <button class="btn btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder" type="button">
+                  Get Scootin
+                </button>
+              </div>
+            </div>
+        
+            <!-- Offcanvas Sidebar (for < md) -->
+            <div class="offcanvas px-4 pt-5 offcanvas-start d-md-none bg-dark-navy text-white" tabindex="-1" id="mobileMenu">
+              <div class="offcanvas-body my-4 d-flex flex-column justify-content-between">
+                <!-- Nav links -->
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="Pages/about.html" target="_blank">About</a>
+                  </li>
+                  <li class="nav-item mt-3">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="Pages/location.html" target="_blank">Location</a>
+                  </li>
+                  <li class="nav-item mt-3">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="Pages/careers.html" target="_blank">Careers</a>
+                  </li>
+                </ul>
+        
+                <!-- Button -->
+                <div class="mt-4">
+                  <button class="btn bg-yellow text-white rounded-0 btn-p fw-bolder w-100" type="button">
+                    Get Scootin
+                  </button>
+                </div>
+              </div>
+            </div>
+        
+          </div>
+      </nav>
+    </header>
+
+    <main class="w-100 overflow-x-hidden d-flex flex-column gap-5">
+
+      <!-- HERO SECTION -->
+
+          <section id="hero" class="w-100 h-auto pb-5 text-white">
+            <div class="text-center text-xl-start px-md-5 pt-md-5 ms-md-2"> 
+              <h1 class="fs-56 fw-bolder letter-space-h1 font-family-space-mono px-5 pt-5 mt-5">
+                Scooter sharing <br class="d-none d-md-flex">made simple</h1>
+            </div>
+
+               <div class="w-100 mt-4 d-flex flex-column flex-xl-row justify-content-between">
+
+                <span class="justify-content-center d-flex align-items-start"><img src="resources/homePage/header-left-straight-line.svg" class="d-none d-xl-block position-relative right mt-4 pt-3" alt="straight yellow line">
+                  <div class="text-center text-xl-start fs-15 line-height-25 font-family-lexend-deca px-5 ms-2 px-md-0 mt-md-2 ms-md-0">
+                    <p>Scoot takes the hassle out of urban mobility. Our bikes 
+                        <br class="d-none d-xl-flex">are placed in 
+                        <br class="d-none d-md-flex d-xl-none">convenient locations in each of our cities.
+                        <br class="d-none d-xl-flex">Use our app to locate the nearest 
+                        <br class="d-none d-md-flex d-xl-none">bike, unlock it with a 
+                        <br class="d-none d-xl-flex">tap, and you’re away!</p>
+                        
+                    <button class="btn mt-4 mt-md-5 btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder font-family-space-mono">Get Scootin</button>
+                  </div>
+                </span>
+
+              <div class="d-flex mt-2 mt-md-5 justify-content-md-between justify-content-xl-none mt-xl-0">
+               <img src="resources/homePage/hero-right-arrow.svg" class="position-relative right-250 w-400" alt="yellow arrow">
+
+                <div class="d-none d-md-flex align-items-end position-relative circles-end pb-md-2 pb-xl-4 mb-xl-3">
+                      <img src="resources/homePage/3-white-circles.svg" alt="three circles">
+                </div>
+              </div>
+              </div>
+           
+          </section>
+
+          <!-- CARDS -->
+
+          <section id="cards" class="w-100 d-flex flex-column justify-content-center align-items-center gap-5 my-5 py-xl-5 flex-xl-row ">
+            <div class="w-5 h-5 d-none d-md-flex"><img src="resources/homePage/line-on-cards.svg" alt="straight line" class="rotate-90 position-relative -z-index right-80 w-70 -top-100" ></div>
+
+             <div id="card-1" class="d-flex flex-column align-items-center justify-content-center 
+                                    flex-md-row gap-md-5 text-center text-md-start
+                                    flex-xl-column align-items-xl-start gap-xl-0">
+                 <span class="rounded-circle w-80 h-80 d-flex justify-content-center align-items-center bg-yellow me-md-4 me-xl-0"><img src="resources/homePage/mobile-inhand.svg" class="p-3" alt="location"></span>
+
+                 <span class="w-470 text-center text-md-start">
+                   <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 pt-5 pb-4">Locate with app</h4>
+                   <p class="font-family-lexend-deca fs-15 line-height-25 text-dim-grey">Use the app to find the nearest scooter to you. 
+                      <br class="d-flex d-md-none d-xl-flex">We are 
+                      <br class="d-none d-md-flex d-xl-none">continuously placing scooters in the 
+                      <br class="d-flex d-md-none d-xl-flex">areas with 
+                      <br class="d-none d-md-flex d-xl-none">most demand, so one should never 
+                      <br class="d-flex d-md-none d-xl-flex">be too far away. </p>
+                   </span>
+                 
+             </div>
+
+              <div id="card-2" class="d-flex flex-column align-items-center justify-content-center
+                                     flex-md-row gap-md-5  text-center text-md-start mt-3 mt-md-0 
+                                     flex-xl-column align-items-xl-start gap-xl-0">
+
+                 <span class="rounded-circle w-80 h-80 d-flex justify-content-center align-items-center bg-yellow me-md-4 me-xl-0"><img src="resources/homePage/scooter.svg" alt="scooter" class="p-xl-3"></span>
+
+                 <span class="w-470 text-center text-md-start">
+                   <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 pt-5 pb-4">Pick your scooter</h4>
+                   <p class="font-family-lexend-deca fs-15 line-height-25 text-dim-grey">We show the most important info for the 
+                      <br class="d-flex d-md-none d-xl-flex">scooters 
+                      <br class="d-none d-md-flex d-xl-none">closest to you. So you know how much 
+                      <br class="d-flex d-md-none d-xl-flex">charge they 
+                      <br class="d-none d-md-flex d-xl-none">have left and can see roughly how 
+                      <br class="d-flex d-md-none d-xl-flex">much it will cost. </p>
+                 </span>
+
+             </div>
+
+              <div id="card-3" class="d-flex flex-column align-items-center justify-content-center 
+                                      flex-md-row gap-md-5 text-center text-md-start mt-3 mt-md-0 
+                                      flex-xl-column align-items-xl-start gap-xl-0">
+                <span class="rounded-circle w-80 h-80 d-flex justify-content-center align-items-center bg-yellow me-md-4 me-xl-0"><img src="resources/homePage/person-on-scooter.svg" class="p-3" alt="person riding"></span>
+
+                <span class="w-470 text-center text-md-start">
+                   <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 pt-5 pb-4">Enjoy the ride</h4>
+                   <p class="font-family-lexend-deca fs-15 line-height-25 text-dim-grey">Scan the QR code and the bike will unlock. 
+                      <br class="d-flex d-md-none d-xl-flex">Retract 
+                      <br class="d-none d-md-flex d-xl-none">the cable lock, put on a helmet, and 
+                      <br class="d-flex d-md-none d-xl-flex">you’re off! Always lock 
+                      <br class="d-none d-md-flex d-xl-none">bikes away from 
+                      <br class="d-flex d-md-none d-xl-flex">walkways and accessibility ramps. </p>
+                </span>    
+             </div>
+          </section>
+
+      <!-- FEATURES -->
+       
+          <section id="features-section" class="w-100 h-auto d-flex flex-column gap-5 p-5 ms-md-4">
+            
+            <article class="feature-1 gap-5 d-flex flex-column-reverse align-items-center justify-content-center flex-xl-row justify-content-xl-between">
+                <div class="mt-4 d-flex flex-column align-items-center justify-content-center                          
+                            align-items-xl-start justify-content-xl-start  text-center text-xl-start ps-xl-5">           <!--used flex shrink-->
+                    <h2 class="font-family-space-mono fw-bolder fs-xs-48 line-height-xs-48 text-dark-navy">
+                            Easy to use
+                        <br class="d-none d-md-flex">riding telemetry</h2>
+                    <p class="font-family-lexend-deca fs-15 line-height-25 pt-4 text-dim-grey">The Scoot app is available with riding telemetry. This means 
+                        <br class="d-none d-md-flex">it can show you your average speed, how long you've been 
+                        <br class="d-none d-md-flex">using the scooter, your traveling distance, and many more 
+                        <br class="d-none d-md-flex">things all in an easy to use app.</p>
+                    <button class="btn mt-4 mt-md-5 btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder font-family-space-mono">Learn More</button>
+                </div>
+                <div id="image-design" class="d-flex gap-md-5 position-relative left-100 w-xl-25">
+                    <div class="w-5 mt-3 mt-md-5 pt-md-5 me-md-5 pe-md-5"><img src="resources/homePage/below-header-right-arrow.svg" alt="arrow" class="position-relative left-xs-30 top-50 right-80 "></div>
+                    <div class="-z-index "><img src="resources/homePage/below-hero-1-img.svg" class="w-430 h-430 "></div>
+                    <span><div class="d-none d-md-flex light-grey-circle w-430 h-430 -z-index ms-xl-2"></div></span>
+                </div>
+            </article>
+
+
+            <article class="feature-2 gap-5 d-flex flex-column align-items-center justify-content-center flex-xl-row justify-content-xl-between mt-5 pt-5">
+
+                <div id="image-design" class="d-flex mt-5 gap-md-5 position-relative right-400 w-xl-25">  <!--  there is w-25 md -->
+                    <div class="d-none d-md-flex light-grey-circle w-430 h-430 -z-index flex-shrink-0"></div>
+                    <div class="-z-index"><img src="resources/homePage/below-hero-2-img.svg" class="w-430 h-430"></div>
+                     <div class="w-0"><img src="resources/homePage/below-header-left-arrow.png" alt="Arrow" class="position-relative right-100"></div>
+                </div>
+
+                 <div class="pt-4 p-md-5 mt-md-5 d-flex flex-column align-items-center justify-content-center text-center 
+                            align-items-xl-start text-xl-start">
+                    <h2 class="font-family-space-mono fw-bolder fs-xs-48 line-height-xs-48 text-dark-navy">Coming to a city 
+                        <br class="d-none d-md-flex">near you</h2>
+                    <p class="font-family-lexend-deca fs-15 line-height-25 pt-4 text-dim-grey">Scoot is available in 4 major cities so far. We’re expanding 
+                        <br class="d-none d-md-flex">rapidly, so be sure to let us know if you want to see us in 
+                        <br class="d-none d-md-flex">your hometown. We’re aiming to let our scooters loose on 23 
+                        <br class="d-none d-md-flex">cities over the coming year.</p>
+                    <button class="btn mt-4 mt-md-5 btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder font-family-space-mono">Learn More</button>
+                </div>
+            </article>
+
+
+            <article class="feature-3 gap-5 d-flex flex-column-reverse align-items-center justify-content-center flex-xl-row justify-content-xl-between mt-5 pt-5">
+                <div class="mt-4 d-flex flex-column align-items-center justify-content-center text-center 
+                            align-items-xl-start justify-content-xl-start text-xl-start ps-xl-5">
+                    <h2 class="font-family-space-mono fw-bolder fs-xs-48 line-height-xs-48 text-dark-navy">Zero hassle 
+                        <br class="d-none d-md-flex">payments</h2>
+                    <p class="font-family-lexend-deca fs-15 line-height-25 pt-4 text-dim-grey">Our payment is as easy as one two three. We accept most 
+                        <br class="d-none d-md-flex">credit cards and debit cards. You can also link your PayPal 
+                        <br class="d-none d-md-flex">account inside the app. Need to pay later? No worries! You 
+                        <br class="d-none d-md-flex">can defer payment for up to a month.</p>
+                    <button class="btn mt-4 mt-md-5 btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder font-family-space-mono">Learn More</button>
+                </div>
+                <div id="image-design" class="d-flex gap-md-5 position-relative left-100 ms-md-5 ps-md-5  w-xl-25">
+                    <div class="w-5 mt-md-5 pt-2 pt-md-4"><img src="resources/homePage/below-header-right-arrow.svg" alt="arrow" class="position-relative top-25 left-270"></div>
+                    <div class="-z-index"><img src="resources/homePage/below-hero-3-img.svg" class="w-430 h-430 rounded-circle"></div>
+                    <span><div class="d-none d-md-flex light-grey-circle w-430 h-430 -z-index ms-xl-2"></div></span>
+                </div>
+            </article>
+          </section>
+    </main>
+
+    <footer class="h-auto w-100 mt-5 pt-5 d-flex flex-column text-white font-family-space-mono">
+
+       <!-- UPPERSIDE -->
+
+        <div class="d-flex flex-column justify-content-center text-center text-xl-start flex-xl-row justify-content-xl-between 
+                    align-items-center p-5 footer-bg -z-index h-300 ">
+            
+            <h4 class="mt-5 fw-bolder fs-xs-48 line-height-xs-48 mt-md-0 ps-md-4 ps-xl-5">Sign up and 
+                  <br class="d-none d-md-flex">Scoot off today</h4>
+
+            <span class="mb-5 d-flex mt-5 mt-xl-0 pe-xl-5 me-xl-5 mb-xl-0 ">
+                <img src="resources/homePage/footer-ios-download.svg" alt="download in Appstore" class="me-2">
+                <img src="resources/homePage/footer-android-download.svg" alt="download in Playstore">
+            </span>
+        </div>
+
+        <!-- LOWERSIDE -->
+
+        <div class="p-5 d-flex flex-column justify-content-between dark-navy-bg h-auto flex-md-row ">
+            <div class="pt-3 d-flex flex-column justify-content-center align-items-center flex-md-row ps-md-4 px-xl-5">
+                <span><img src="resources/homePage/footer-scoot.svg" alt="scoot"></span>
+                <ul class="d-flex flex-column justify-content-center align-items-center list-unstyled ms-md-5 fw-bolder fs-15 line-height-25 text-dim-grey flex-md-row">
+                     <li class="nav-item mt-5 mt-md-0">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey"  href="Pages/about.html" target="_blank">About</a>
+                   </li>
+                   <li class="nav-item mt-4 mt-md-0 ms-md-4 ms-xl-5">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="Pages/location.html" target="_blank">Location</a>
+                   </li>
+                   <li class="nav-item mt-4 mt-md-0 ms-md-4 ms-xl-5">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="Pages/careers.html" target="_blank">Careers</a>
+                   </li>
+                </ul>
+              
+            </div>
+            <div class="pb-5 d-flex gap-3 justify-content-center align-items-center align-items-md-end mt-5 pt-5 mt-md-0 pt-md-0 pb-md-0 gap-md-4 pe-xl-5 me-xl-5 ">
+                <iconify-icon class="hover-white"  icon="uil:facebook" width="28" height="28"></iconify-icon>
+                <iconify-icon class="hover-white" icon="mdi:twitter" width="28" height="28"></iconify-icon>
+                <iconify-icon class="hover-white" icon="mdi:instagram" width="28" height="28"></iconify-icon>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</html>

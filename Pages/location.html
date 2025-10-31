@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="../styles/location.css">
+   <style>
+        @import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Lexend+Deca:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+    <title>Location</title>
+</head>
+<body>
+    
+    <header>
+      <nav class="navbar navbar-light bg-white w-100 py-4 px-5 
+                 navbar-expand-md">
+
+          <div class="container-fluid font-family-space-mono px-xl-5 mx-xl-4">
+        
+             <!-- Toggler (visible only < md) -->
+           <button class="navbar-toggler border-0 d-md-none " type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
+                aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+          <span class="toggler-icon"></span>
+           </button>
+        
+   
+            <a class="navbar-brand flex-grow-1 text-center flex-md-grow-0" href="#">
+              <img src="../resources/homePage/scoot-nav.svg" alt="scoot">
+            </a>
+  
+            <!-- Nav links + button (visible from md and up) -->
+            <div class="collapse navbar-collapse d-none d-md-flex " id="navbarNav">
+              <ul class="navbar-nav ms-5 me-auto mb-xl-0">
+                <li class="nav-item">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="../index.html" target="_blank">Home</a>
+                </li>
+                <li class="nav-item ms-4">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="../Pages/careers.html" target="_blank">Careers</a>
+                </li>
+                <li class="nav-item ms-4">
+                  <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="../Pages/about.html" target="_blank">About</a>
+                </li>
+              </ul>
+              <div class="d-flex">
+                <button class="btn btn-outline-white bg-yellow text-white rounded-0 btn-p fw-bolder" type="button">
+                  Get Scootin
+                </button>
+              </div>
+            </div>
+        
+            <!-- Offcanvas Sidebar (for < md) -->
+            <div class="offcanvas px-4 pt-5 offcanvas-start d-md-none bg-dark-navy text-white" tabindex="-1" id="mobileMenu">
+              <div class="offcanvas-body my-4 d-flex flex-column justify-content-between">
+                <!-- Nav links -->
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="../index.html" target="_blank">Home</a>
+                  </li>
+                  <li class="nav-item mt-3">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="Pages/careers.html" target="_blank">Careers</a>
+                  </li>
+                  <li class="nav-item mt-3">
+                    <a class="nav-link fw-bold fs-18 line-height-25 text-white" href="../Pages/about.html" target="_blank">About</a>
+                  </li>
+                </ul>
+        
+                <!-- Button -->
+                <div class="mt-4">
+                  <button class="btn bg-yellow text-white rounded-0 btn-p fw-bolder w-100" type="button">
+                    Get Scootin
+                  </button>
+                </div>
+              </div>
+            </div>
+        
+          </div>
+      </nav>
+    </header>
+
+    <main class="w-100 overflow-x-hidden d-flex flex-column gap-5">
+
+           <!-- HERO -->
+         <section id="hero" class="text-white h-200 d-flex justify-content-between px-xl-5">
+              <h1 class="d-flex justify-content-center align-items-center flex-grow-1
+                         d-md-block flex-md-grow-0 font-family-space-mono fs-56 p-5 ms-4
+                        letter-space-h1 fw-bolder ms-md-5 mt-md-2 ms-xl-4 ">
+                        Location</h1>
+             <div class="d-none d-md-flex align-items-center position-relative circles-end ">
+                      <img src="../resources/homePage/3-white-circles.svg" alt="three circles">
+                </div>
+         </section>
+     
+        <section class="d-flex flex-column gap-5">
+          <!-- LOCATION -->
+            <span class="mt-4 pt-md-5 mt-md-5 w-100 d-flex justify-content-center"> 
+              <img src="../resources/locationPage/location-img.svg" alt="Locations" class="w-75 d-none d-md-block" > 
+              <img src="../resources/locationPage/location-sm-img.svg" alt="Location map" class="w-75 d-block d-md-none"> 
+            </span>
+  
+          <!-- LOCATION HEADINGS -->
+            <div class="w-100 d-flex flex-column gap-3 justify-content-center align-items-center text-center
+                        d-md-none px-5 py-4">
+              <span class="w-100 bg-light-yellow py-3"> 
+                <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 ">
+                      New York
+                   </h4> 
+              </span>
+              
+              <span class="w-100 bg-light-yellow py-3"> 
+                <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 ">
+                      London
+                   </h4> 
+              </span>
+
+              <span class="w-100 bg-light-yellow py-3"> 
+                <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 ">
+                      Jakarta
+                   </h4> 
+              </span>
+              
+              <span class="w-100 bg-light-yellow py-3"> 
+                <h4 class="font-family-space-mono text-dark-navy fs-24 fw-bolder line-height-28 letter-space-h4 ">
+                      Yokohama
+                   </h4> 
+              </span>
+             </div>
+
+           <!-- FEATURE CARD   -->
+
+          <div class="w-100 d-flex flex-column flex-xl-row align-items-center justify-content-center gap-4 px-5 py-4 text-center gap-xl-5 text-xl-start">
+            <span class="px-md-5 px-xl-0 me-xl-3"> <h1 class="font-family-space-mono text-dark-navy fs-48 fw-bolder line-height-48 letter-space-h4 ">
+                      Your City 
+                      <br class="d-none d-xl-block">Not Listed?
+                   </h1>                    
+            </span>
+            <span class="px-md-5 px-xl-0 me-xl-3">
+                <p class="font-family-lexend-deca fs-15 line-height-25 text-dim-grey mt-md-2 ms-md-3">
+                      If you’d like to see Scoot in your hometown, be sure to let us 
+                      <br class="d-none d-xl-block">know. We track requests and plan launches based on 
+                      <br class="d-none d-xl-block"> demand. Feel free to message us by clicking the link or 
+                      <br class="d-none d-xl-block">messaging us on social.
+                   </p>
+            </span>
+            <span> <button class="btn btn-outline-white bg-yellow text-white rounded-0 font-family-space-mono px-5 py-3 ms-3 fw-bolder" type="submit">
+                     Message Us
+                   </button>
+            </span>
+          </div>
+        </section>
+    </main>
+
+      <!-- FOOTER -->
+    <footer class="h-auto w-100 mt-5 pt-5 d-flex flex-column text-white font-family-space-mono">
+
+       <!-- UPPERSIDE -->
+
+        <div class="d-flex flex-column justify-content-center text-center align-items-center 
+                    px-3 p-5 footer-bg -z-index h-300 text-xl-start flex-xl-row justify-content-xl-between">
+            
+            <h4 class="mt-5 fs-xs-48 line-height-xs-48 fs-48 line-height-48 fw-bolder mt-xl-0 px-md-5 mx-md-5 ps-xl-4">Sign up and 
+                  <br class="d-none d-xl-flex">Scoot off today</h4>
+
+            <span class="mb-5 d-flex mt-5 mt-xl-0 pe-xl-5 me-xl-5 mb-xl-0 ">
+                <img src="../resources/homePage/footer-ios-download.svg" alt="download in Appstore" class="me-2">
+                <img src="../resources/homePage/footer-android-download.svg" alt="download in Playstore">
+            </span>
+        </div>
+
+        <!-- LOWERSIDE -->
+
+        <div class="p-5 d-flex flex-column justify-content-between dark-navy-bg h-auto flex-md-row ">
+            <div class="pt-3 d-flex flex-column justify-content-center align-items-center flex-md-row ps-md-4 px-xl-5">
+                <span><img src="../resources/homePage/footer-scoot.svg" alt="scoot"></span>
+                <ul class="d-flex flex-column justify-content-center align-items-center list-unstyled ms-md-5 fw-bolder fs-15 line-height-25 text-dim-grey flex-md-row">
+                     <li class="nav-item mt-5 mt-md-0">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey"  href="../index.html" target="_blank">Home</a>
+                   </li>
+                   <li class="nav-item mt-4 mt-md-0 ms-md-4 ms-xl-5">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="../Pages/careers.html" target="_blank">Careers</a>
+                   </li>
+                   <li class="nav-item mt-4 mt-md-0 ms-md-4 ms-xl-5">
+                     <a class="nav-link fw-bolder fs-15 line-height-25 text-dim-grey" href="../Pages/about.html" target="_blank">About</a>
+                   </li>
+                </ul>
+              
+            </div>
+            <div class="pb-5 d-flex gap-3 justify-content-center align-items-center align-items-md-end mt-5 pt-5 mt-md-0 pt-md-0 pb-md-0 gap-md-4 pe-xl-5 me-xl-5 ">
+                <iconify-icon class="hover-white"  icon="uil:facebook" width="28" height="28"></iconify-icon>
+                <iconify-icon class="hover-white" icon="mdi:twitter" width="28" height="28"></iconify-icon>
+                <iconify-icon class="hover-white" icon="mdi:instagram" width="28" height="28"></iconify-icon>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</html>

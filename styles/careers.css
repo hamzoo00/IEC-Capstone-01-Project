@@ -1,0 +1,264 @@
+:root {
+    --yellow-color:rgb(252, 183, 43);
+    --dark-navy-color:rgb(73, 85, 103);
+    --dim-grey-color:rgb(147, 156, 170);
+    --light-grey-color:rgb(229, 236, 244);
+    --footer-bg-color:rgb(51,58,68);
+    --white-color: #fff;
+    --snow-color:rgb(242, 245, 249);
+    --light-yellow:rgb(255, 244, 223);
+    --font-space-mono: "space mono";
+    --font-lexend-deca: "lexend deca";
+}
+
+* {
+    margin: 0px !important;
+    padding:0px !important;
+}
+
+
+/* ================ COLORS ================= */
+.bg-dark-navy {background-color: var(--footer-bg-color) !important;}
+.bg-snow{background-color: var(--snow-color) !important;}
+.bg-yellow{background-color: var(--yellow-color) !important;}
+.dark-navy-bg{background-color: var(--footer-bg-color);}
+.light-grey-circle{border-radius: 50% !important; background-color: var(--light-grey-color) !important;}
+.text-dark-navy{color: var(--dark-navy-color)!important;}
+.text-dim-grey{color: var(--dim-grey-color)!important;}
+.text-light-grey{color: var(--light-grey-color)!important;}
+
+/* ================ FONT FAMILY ================= */
+.font-family-lexend-deca{font-family: var(--font-lexend-deca)!important;}
+.font-family-space-mono{font-family: var(--font-space-mono)!important;}
+
+/* ================ FONT SIZE ================= */
+.fs-15{font-size: 15px !important;}
+.fs-24{font-size: 24px !important;}
+.fs-40{font-size: 40px !important;}
+.fs-48{ /* font-size: 48px !important; overridden in media queries */ }
+.fs-56{font-size: 56px !important;}
+
+/* ================ LINE HEIGHT ================= */
+.line-height-25{line-height: 25px !important;}
+.line-height-28{ line-height: 28px !important;}
+.line-height-48{ /* line-height: 48px !important; overridden in media queries */ }
+
+/* ================ LETTER / WORD SPACING ================= */
+.letter-space-h1{letter-spacing: -2.5px !important;}
+.letter-space-h2{letter-spacing: -2.14 px !important;}
+.letter-space-h4{letter-spacing: -1.07px !important;}
+/* .letter-space-p{word-spacing: -1px;} */
+
+/* ================ HEIGHT ================= */
+.h-100vh{height: 100vh !important;}
+.h-200{height: 200px !important;}
+.h-37{height: 37x !important;}
+.h-430{ /* height: 400px !important; overridden in media queries */ }
+.h-50vh{height: 70vh !important;}
+.h-5{ /* height: 5px; set in media queries where used */ }
+.h-80{height: 80px !important;}
+.h-80vh{height: 80vh !important;}
+
+/* ================ WIDTH ================= */
+.w-0{width: 0px !important;}
+.w-170{width: 170px !important;}
+.w-247{ /* width: 247px !important; set in media queries where used */ }
+.w-400{width: 400px !important;}
+.w-430{ /* width: 400px !important; overridden in media queries */ }
+.w-5{width: 5px;}
+.w-70{width: 70vw !important;}
+.w-80{width: 80px !important;}
+.w-470{ /* width: 470px; set in media queries where used */ }
+
+/* ================ BORDER RADIUS ================= */
+.border-radius-none{border-radius: 0px !important;}
+.border-radius-round{border-radius: 50% !important;}
+
+/* ================ POSITION / Z-INDEX ================= */
+.-top-100{ /* top:-100px !important; overridden in media queries */ }
+.-z-index{z-index: -1 !important;}
+.circles-end{ /* left: 40px !important; overridden in media queries */ }
+/* .left-100{left: 100px !important;} */
+.left-270{ /* left: 270px !important; overridden in media queries */ }
+.right{right:30px !important;}
+.right-100{ /* right: 1000px !important; overridden in media queries */ }
+.right-600{ /* right: 620px !important; overridden in media queries */ }
+.right-80{ /* right: 100px; overridden in media queries */ }
+.top-260{top: 260px !important;}
+
+/* ================ PADDING / BUTTONS ================= */
+.btn-p{ padding: 15px 35px !important;}
+.btn:hover{
+     background-color:transparent !important;
+     border: 2px solid var(--yellow-color) !important; 
+     color: var(--yellow-color) !important;
+     cursor: pointer !important;
+}
+
+/* ================ HOVERS ================= */
+.hover-white{
+      color: var(--yellow-color);
+}
+.hover-white:hover{
+    color: var(--white-color) !important;
+}
+.nav-link:hover{color: var(--yellow-color) !important;}
+
+/* ================ BACKGROUNDS ================= */
+#hero{
+    background-image: url(../resources/careersPage/career-hero-bg.svg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position:41% 0px;
+}
+.footer-bg{ 
+    background-image: url(../resources/homePage/footer-bg.svg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: center; overridden in media queries */
+}
+
+/* ================ NAV (OFFCANVAS & TOGGLER) ================= */
+.offcanvas{
+    top: 5rem !important;
+    width: 17rem !important;
+}
+.offcanvas-backdrop.show{
+    top: 5rem !important;
+}
+
+/* ================ BASE STYLES ================= */
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+
+/* ================ HAMBURGER TO CROSS ================= */
+.navbar-toggler {
+  width: 30px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  cursor: pointer;
+}
+
+/* Bars */
+.toggler-icon {
+  width: 100%;
+  height: 6px;
+  background: var(--yellow-color);
+  transition: all 0.4s ease-in-out;
+}
+
+/* --- Animate into X --- */
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(1) {
+  transform: rotate(45deg)  translateY(13px);
+}
+
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(2) {
+  opacity: 0;
+}
+
+nav:has(#mobileMenu.show) .navbar-toggler .toggler-icon:nth-child(3) {
+  transform: rotate(-45deg)  translateY(-13px);
+}
+
+/* ===================== MEDIA QUERIES (selectors alphabetized) ===================== */
+
+/* mobile landscape (≤576px) */
+@media (max-width: 576px) {
+  .accordion-button::after{margin-right: 1px;}
+  .fs-48 {font-size: 32px !important;}
+  .fs-xs-24 {font-size: 18px !important;}
+  .footer-bg{background-position:right bottom ;}
+  .h-430 {height: 311px !important;}
+  .left-270 {left: 100px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .line-height-48 {line-height:32px !important ;}
+  .line-height-xs-28 {line-height: 24px !important;}
+  .right-100 {right: 840px !important;}
+  .right-250 {right: 250px !important;}
+  .right-600{right: 350px !important;}
+  .right-80{right: 0px;}
+  .w-247{width: 247px !important;}
+  .w-430 {width: 311px !important;}
+}
+
+/* tablets (≥576px) */
+@media (min-width: 576px) {
+  .fs-48 {font-size: 32px !important;}
+  .fs-xs-24 {font-size: 18px !important;}
+  .footer-bg{background-position:right bottom ;}
+  .h-430 {height: 311px !important;}
+  .left-270 {left: 100px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .line-height-48 {line-height:32px !important ;}
+  .line-height-xs-28 {line-height: 24px !important;}
+  .right-100 {right: 840px !important;}
+  .right-250 {right: 250px !important;}
+  .right-600{right: 350px !important;}
+  .right-80{right: 0px;}
+  .w-247{width: 247px !important;}
+  .w-430 {width: 311px !important;}
+}
+
+/* tabs (≥768px) */
+@media (min-width: 768px) {
+  .circles-end{left: 40px !important;}
+  .fs-48 {font-size: 48px !important;}
+  .fs-xs-24 {font-size: 24px !important;}
+  .fs-xs-48 {font-size: 48px !important;}
+  .footer-bg{background-position:right center;}
+  .h-430 {height: 430px !important;}
+  .h-5{height: 5px;}
+  .left-100{left: 180px !important;}
+  .left-270 {left: 300px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .line-height-48 {line-height:48px !important ;}
+  .line-height-xs-28 {line-height: 28px !important;}
+  .line-height-xs-48 {line-height:48px !important ;}
+  .right-100 {right: 1030px !important;}
+  .right-250 {right: 80px !important;}
+  .right-400{right: 210px !important;}
+  .right-600{right: 660px !important;}
+  .right-80{right: 0px;}
+  .rotate-90 {  transform: rotate(90deg);}
+  .w-430 {width: 430px !important;}
+  .w-470 {width: 470px;}
+  .w-70{height:400px;}
+  .w-247{width: 180px;}
+}
+
+/* Tabs /small desktop (≥992px) */
+@media (min-width: 992px) {
+  .footer-bg{background-position:center;}
+  .h-430 {height: 430px !important;}
+  .h-5{height: 5px;}
+  .left-100{left: 160px !important;}
+  .left-270 {left: 300px !important;}
+  .left-xs-30{left: 0px !important; } 
+  .right-100 {right: 1030px !important;}
+  .right-250 {right: 80px !important;}
+  .right-400{right: 230px !important;}
+  .right-80{right: 0px;}
+  .rotate-90 {  transform: rotate(90deg);}
+  .w-430 {width: 430px !important;}
+  .w-470 {width: 470px;}
+  .w-70{height:400px;}
+}
+
+/* Desktops(≥1200px) */
+@media (min-width: 1200px) {
+  .-top-100{top: -300px !important;}
+  .circles-end{left: 80px !important;}
+  .h-300{height: 300px !important;}
+  .left-100{left: -350px !important;}
+  .right-250 {right: 0px !important;}
+  .right-400{right: 400px !important;}
+  .right-80 {right: 100px !important;}
+  .rotate-90 {  transform: rotate(0deg);}
+  .w-470 {width: auto;}
+  .w-xl-25{width: 25% !important;}
+  .w-xl-50{width: 50% !important;}
+}
+
